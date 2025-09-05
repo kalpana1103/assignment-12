@@ -1,0 +1,14 @@
+{
+  "name": "ims_app",
+  "version": "1.0.0",
+  "description": " inventory management system",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
